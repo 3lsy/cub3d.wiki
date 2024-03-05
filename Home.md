@@ -1,1 +1,1 @@
-# Welcome to the cub3d wiki!
+# Welcome to the cub3d wiki! 🧊
