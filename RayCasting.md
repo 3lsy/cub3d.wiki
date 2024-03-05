@@ -1,0 +1,1 @@
+All the necessary calculations to translate the perspective of the player into a matrix of pixels aka. image.
