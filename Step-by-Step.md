@@ -7,6 +7,8 @@
 - [ ] Verify that the file is a file and that it can be read
 
 ### Checking the content of the configuration file
+***
+
 - [ ] Ignore the empty lines in the file
 
 #### Wall texture syntax
@@ -33,3 +35,19 @@
 - [ ] Verify that there is **only one** of these characters in the map: `N`, `S`, `E`, `W`
 - [ ] Verify with an algorithm that the map is closed/surrounded by walls ( `1` )
 - [ ] Return **Error\n** and a **proper error message** in case of ANY misconfiguration.
+
+#### Retrieving content of the configuration file
+If everything is correct after the previous evaluation, we can proceed:
+- [ ] Save the information of the configuration file in the structures
+
+### Graphical part
+***
+
+- [ ] Initialize graphics
+- [ ] Calculate the image of the perspective of the player in the maze
+- [ ] Display image
+- [ ] Handle user events
+- [ ] Translate the event to the proper perspective calculations of the player
+- [ ] Display the new perspective with an image
+- [ ] Repeat until the user exits
+- [ ] Free everything and call the destructor
