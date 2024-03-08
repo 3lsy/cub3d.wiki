@@ -9,7 +9,8 @@
 ### Checking the content of the configuration file
 ***
 
-- [ ] Ignore the empty lines in the file
+- [ ] Ignore the empty lines in the file (there shouldn't be any empty lines between the map content)
+- [ ] The "wall texture" and "floor and ceiling colors" components can be in any order. Just respect that the map content is always last in the file. 
 
 #### Wall texture syntax
 > More details [here](https://github.com/3lsy/cub3d/wiki/Architecture-of-the-project#wall-syntax)
