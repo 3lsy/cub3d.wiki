@@ -21,3 +21,9 @@ sudo mkdir -p /usr/local/man/man3 && sudo cp lib/minilibx-linux/man/man3/mlx*.3 
 ```bash
 make
 ```
+
+## Run cub3d
+
+```bash
+./cub3d <config_file.cub>
+```
