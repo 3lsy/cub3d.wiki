@@ -18,8 +18,6 @@ sudo mkdir -p /usr/local/man/man3 && sudo cp lib/minilibx-linux/man/man3/mlx*.3 
 ```
 ## Build cub3d
 
-
-## Make the project
 ```bash
 make
 ```
