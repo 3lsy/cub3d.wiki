@@ -1,7 +1,25 @@
 # Setting up
-## Github repository
+## Clone Github repository
 
 To clone the repository run the following line:
 ```bash
 git clone --recurse-submodules git@github.com:3lsy/cub3d.git
+cd cub3d/
+```
+
+## Setup miniLibX
+
+```bash
+sudo apt-get install gcc make xorg libxext-dev libbsd-dev
+make -C lib/minilibx-linux
+sudo cp lib/minilibx-linux/libmlx*.a /usr/local/lib
+sudo cp lib/minilibx-linux/mlx.h /usr/local/include
+sudo mkdir -p /usr/local/man/man3 && sudo cp lib/minilibx-linux/man/man3/mlx*.3 /usr/local/man/man3
+```
+## Build cub3d
+
+
+## Make the project
+```bash
+make
 ```
