@@ -44,11 +44,11 @@ If everything is correct after the previous evaluation, we can proceed:
 ### Graphical part
 ***
 
-- [ ] Initialize graphics
+- [X] Initialize graphics
 - [ ] Calculate the image of the perspective of the player in the maze
 - [ ] Display image
 - [ ] Handle user events
 - [ ] Translate the event to the proper perspective calculations of the player
 - [ ] Display the new perspective with an image
 - [ ] Repeat until the user exits
-- [ ] Free everything and call the destructor
+- [X] Free everything and call the destructor
