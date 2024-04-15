@@ -12,7 +12,7 @@ cd cub3d/
 From the root of the repository, run:
 
 ```bash
-sudo apt-get install gcc make xorg libxext-dev libbsd-dev
+sudo apt-get install gcc make xorg libxext-dev libbsd-dev clang
 make -C lib/minilibx-linux
 sudo cp lib/minilibx-linux/libmlx*.a /usr/local/lib
 sudo cp lib/minilibx-linux/mlx.h /usr/local/include
