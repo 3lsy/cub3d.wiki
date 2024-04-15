@@ -9,6 +9,8 @@ cd cub3d/
 
 ## Setup miniLibX
 
+From the root of the repository, run:
+
 ```bash
 sudo apt-get install gcc make xorg libxext-dev libbsd-dev
 make -C lib/minilibx-linux
